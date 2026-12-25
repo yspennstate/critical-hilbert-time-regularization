@@ -1,5 +1,7 @@
 # Time regularization at p = 2 for critical stochastic evolution equations in Hilbert spaces
 
+Zenodo: [doi:10.5281/zenodo.24202559](https://doi.org/10.5281/zenodo.24202559) (all versions).
+
 Yitzchak Shmalo
 
 The paper (`main.tex`, `main.pdf`) treats Problem 6 of A. Agresti and M. Veraar, *Nonlinear SPDEs and maximal regularity: an extended survey*, NoDEA 32 (2025), article 123 (arXiv:2501.18561): does the regularization result of Theorem 5.7 of the survey extend to p = 2 in the critical case, where equality holds in condition (6.1) for some j?
